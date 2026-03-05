@@ -10,13 +10,13 @@
   "author": "Samuel Ashman <seashman@amazon.com>",
   "license": "ISC",
   "dependencies": {
-    "@aws-sdk/client-personalize": "^3.53.0",
-    "@aws-sdk/client-personalize-events": "^3.53.0",
-    "@aws-sdk/client-personalize-runtime": "^3.53.0",
+    "@aws-sdk/client-personalize": "^3.1002.0",
+    "@aws-sdk/client-personalize-events": "^3.1002.0",
+    "@aws-sdk/client-personalize-runtime": "^3.1002.0",
     "fs": "^0.0.1-security"
   },
   "devDependencies": {
-    "jest": "^27.5.1"
+    "jest": "^30.2.0"
   },
   "compilerOptions": {
     "resolveJsonModule": true,
