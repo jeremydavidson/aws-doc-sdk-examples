@@ -14,8 +14,8 @@
     "@aws-sdk/node-http-handler": "^3.32.0",
     "@aws-sdk/credential-provider-cognito-identity": "^3.32.0",
     "@aws-sdk/client-cognito-identity": "^3.32.0",
-    "uuid": "^8.3.2",
-    "webpack": "^4.42.0",
+    "uuid": "^14.0.0",
+    "webpack": "^5.106.2",
     "webpack-cli": "^3.3.11"
   },
   "devDependencies": {
