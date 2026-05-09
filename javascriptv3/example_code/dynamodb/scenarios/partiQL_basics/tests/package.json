@@ -2,7 +2,7 @@
   "author": "Brian Murray <brmur@amazon.com>",
   "license": "Apache 2.0",
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.32.0"
+    "@aws-sdk/client-s3": "^3.1045.0"
   },
   "devDependencies": {
     "@babel/preset-env": "^7.14.4",
